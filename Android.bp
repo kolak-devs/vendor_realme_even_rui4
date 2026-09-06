@@ -7367,14 +7367,14 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libmnl",
+	name: "libmnl-mtk",
 	owner: "realme",
 	strip: {
 		none: true,
 	},
 	target: {
 		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libmnl.so"],
+			srcs: ["proprietary/vendor/lib64/libmnl-mtk.so"],
 		},
 	},
 	compile_multilib: "64",
