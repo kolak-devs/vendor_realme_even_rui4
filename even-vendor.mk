@@ -2232,7 +2232,6 @@ PRODUCT_PACKAGES += \
     libvdblurless \
     libvia-ril \
     libviamipc-ril \
-    libwifi-hal-mtk \
     libwifitest \
     libwpfa \
     libwvhidl \
