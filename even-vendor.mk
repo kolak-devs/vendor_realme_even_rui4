@@ -2228,6 +2228,7 @@ PRODUCT_PACKAGES += \
     libmtkcam_imgbuf \
     libmtkcam_metadata \
     libmtkcam_metastore \
+    libmtkcam_metastore_even \
     libmtkcam_modulefactory_aaa \
     libmtkcam_modulefactory_custom \
     libmtkcam_modulefactory_drv \
