@@ -2165,6 +2165,11 @@ PRODUCT_PACKAGES += \
     libcamera_core_hwi \
     libVDSuperPhotoAPI \
     libvdsuperphoto \
+    libarcsoft_hdr_denoise_api \
+    libarcsoft_hdr_couple_api \
+    libarcsoft_low_light_hdr \
+    libarcsoft_high_dynamic_range \
+    libarcsoft_smart_denoise \
     libcameracustom.eis \
     libcameracustom.plugin \
     libcameracustom \
