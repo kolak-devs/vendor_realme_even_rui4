@@ -2163,6 +2163,8 @@ PRODUCT_PACKAGES += \
     libcamdrv_twin \
     libcamera2ndk_vendor \
     libcamera_core_hwi \
+    libVDSuperPhotoAPI \
+    libvdsuperphoto \
     libcameracustom.eis \
     libcameracustom.plugin \
     libcameracustom \
